@@ -24,9 +24,9 @@ through the Puck checkout, build Puck's static site, then update the existing
 
 ```sh
 # From the TinyDraw checkout or worktree:
-./scripts/puck /Users/sarah/src/a/puck
+./scripts/puck ~/src/a/puck
 
-# From /Users/sarah/src/a/puck:
+# From ~/src/a/puck:
 bun run build
 wrangler deploy \
   --name tinydraw2 \
